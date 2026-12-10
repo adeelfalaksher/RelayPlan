@@ -13,7 +13,7 @@
     "video:thumbnail": "remotion still video/index.tsx Thumbnail video/out/thumbnail.png"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.534",
+    "@remotion/cli": "^4.0.549",
     "@remotion/media": "4.0.534",
     "clsx": "^2.1.1",
     "lucide-react": "^0.468.0",
